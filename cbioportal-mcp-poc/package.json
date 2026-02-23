@@ -1,0 +1,17 @@
+{
+  "name": "cbioportal-mcp-poc",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Proof-of-concept MCP server for cBioPortal study summaries",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}
